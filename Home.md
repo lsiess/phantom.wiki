@@ -57,8 +57,8 @@ Working solution : prevent the automatic commit of the merge and then remove dev
 
 
 The solution with .gitattribues does not work for me ?
- git config --global merge.ours.driver true
- git checkout master
- echo "devel merge=ours" >> .gitattributes
- git merge --no-commit --no-ff wind
+ _git config --global merge.ours.driver true_
+ _git checkout master_
+ _echo "devel merge=ours" >> .gitattributes_
+ _git merge --no-commit --no-ff wind_
 ```
