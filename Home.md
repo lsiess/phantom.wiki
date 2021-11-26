@@ -49,7 +49,7 @@ Merge local master into wind branch
 Ignore devel directory when merging wind with master
 ----------------------------------------------------
 ```
-Working solution : prevent the automatic commit of the merge and then remove devel before commiting
+Working solution : prevent the automatic commit of the merge, remove devel and commit without devel
  git checkout master
  git merge --no-commit --no-ff wind
  git reset -- devel
@@ -57,8 +57,8 @@ Working solution : prevent the automatic commit of the merge and then remove dev
 
 
 The solution with .gitattribues does not work for me ?
- _git config --global merge.ours.driver true_
- _git checkout master_
- _echo "devel merge=ours" >> .gitattributes_
- _git merge --no-commit --no-ff wind_
+ git config --global merge.ours.driver true
+ git checkout master
+ echo "devel merge=ours" >> .gitattributes
+ git merge --no-commit --no-ff wind
 ```
