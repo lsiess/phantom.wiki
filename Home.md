@@ -53,6 +53,7 @@ Working solution : prevent the automatic commit of the merge, remove devel and c
  git checkout master
  git merge --no-commit --no-ff wind
  git reset -- devel
+ rm -Rf devel
  git commit
 
 
@@ -62,3 +63,4 @@ The solution with .gitattribues does not work for me ?
  echo "devel merge=ours" >> .gitattributes
  git merge --no-commit --no-ff wind
 ```
+
