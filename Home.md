@@ -45,3 +45,19 @@ Merge local master into wind branch
  git checkout wind
  git merge master
 ```
+
+Ignore devel Directory when merging wind with master
+----------------------------------------------------
+```
+ git config --global merge.ours.driver true
+ git checkout master
+ echo "devel merge=ours" >> .gitattributes
+
+steps 1,2,3 should be done only once. Then 
+
+ git merge wind
+
+to prevent the automatic commit of the merging uses the option
+ git merge --no-ff --no-commit wind 
+
+```
