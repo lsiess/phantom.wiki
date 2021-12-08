@@ -24,6 +24,10 @@ getting updates:
  git pull
  git stash pop
 
+branches
+ git branch -a  --> list available branches
+ git checkout mybranch
+
 set OMP THREAD number
   export OMP_NUM_THREADS=1
 ```
