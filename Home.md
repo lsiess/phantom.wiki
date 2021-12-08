@@ -28,8 +28,8 @@ set OMP THREAD number
   export OMP_NUM_THREADS=1
 ```
 
-Merge official PHANTOM branch with master
------------------------------------------
+Merge official PHANTOM branch with local master
+-----------------------------------------------
 ```
  git checkout master
  git pull
