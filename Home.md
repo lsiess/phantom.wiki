@@ -26,7 +26,9 @@ getting updates:
 
 branches
  git branch -a  --> list available branches
- git checkout mybranch
+ git checkout -b mybranch --> create new branch
+ git push origin mybranch --> push new branch on github
+
 
 set OMP THREAD number
   export OMP_NUM_THREADS=1
