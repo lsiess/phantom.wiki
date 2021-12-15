@@ -19,6 +19,9 @@ getting a specific revision
 undo last commit while keeping the changes
  git reset --soft HEAD~1
 
+reset all local changes (commit not done yet)
+ git reset --hard
+
 getting updates:
  git stash
  git pull
