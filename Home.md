@@ -29,6 +29,7 @@ getting updates:
 
 branches
  git branch -a  --> list available branches
+ git branch -r  --> list remote branches
  git checkout -b mybranch --> create new branch
  git push origin mybranch --> push new branch on github
 
