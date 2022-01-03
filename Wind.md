@@ -35,19 +35,7 @@ adds several option blocks in the .in file to control the wind parameters, dust 
       iboundary_spheres =           5    ! number of boundary spheres (integer)
              sonic_type =           0    ! find transonic solution (1=yes,0=no)
          outer_boundary =         50.    ! delete gas particles outside this radius (au)
-
-   # options controlling dust
-          idust_opacity =           2    ! compute dust opacity (0=off,1=on (bowen), 2 (Gail))
-              kappa_gas =   2.000E-04    ! constant gas opacity (cm²/g)
-          wind_CO_ratio =       2.000    ! wind initial C/O ratio
-
-   # options for injecting/removing particles
                   rkill =      -1.000    ! deactivate particles outside this radius (<0 is off)
-
-   # options controling radiation pressure from sink particles
-        isink_radiation =           3    ! sink radiation pressure method (0=off,1=alpha,2=dust,3=alpha+dust)
-              alpha_rad =       1.000    ! fraction of the gravitational acceleration imparted to the gas
-             iget_tdust =           0    ! method for computing dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy 3:MCFOST)
 
 Here’s a brief description of each of them (remember that technical details can be found in `Siess et al. (in
 prep) <https://imgflip.com/i/389twd>`__)
@@ -107,13 +95,70 @@ This parameters gives the ratio between the distance of 2 particles on an ejecte
 
 ::
 
-set the number of innermost shells 
+set the number of shells that serve as inner boundary condition for the wind
 
 ::
          outer_boundary =         50.    ! delete gas particles outside this radius (au)
 
 to limit the number of particles, removes from the memory the particles that reach the distance given by outer_boundary (in astronomical unit)
 
+::
 
+                  rkill =      -1.000    ! deactivate particles outside this radius (<0 is off)
+
+remove particle from the memory if its distance to the central star exceeds outer_boundary
+
+::
+
+   # options controlling dust
+          idust_opacity =           2    ! compute dust opacity (0=off,1=on (bowen), 2 (Gail))
+              kappa_gas =   2.000E-04    ! constant gas opacity (cm²/g)
+          wind_CO_ratio =       2.000    ! wind initial C/O ratio
+
+::
+
+          idust_opacity =           2    ! compute dust opacity (0=off,1=on (bowen), 2 (Gail))
+
+set the type of dust formalism. Nucleation is only available with ``idust_opacity = 2``
+
+::
+
+              kappa_gas =   2.000E-04    ! constant gas opacity (cm²/g)
+
+default gas opacity
+
+::
+
+          wind_CO_ratio =       2.000    ! wind initial C/O ratio
+
+set the C/O ratio of the ejected wind material. For the moment only C-rich chemistry (C/O > 1) is implemented.
+
+::
+
+   # options controling radiation pressure from sink particles
+        isink_radiation =           3    ! sink radiation pressure method (0=off,1=alpha,2=dust,3=alpha+dust)
+              alpha_rad =       1.000    ! fraction of the gravitational acceleration imparted to the gas
+             iget_tdust =           0    ! method for computing dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy 3:MCFOST)
+
+::
+
+        isink_radiation =           3    ! sink radiation pressure method (0=off,1=alpha,2=dust,3=alpha+dust)
+
+set how radiation pressure is accounted for. The star's effective gravity is given by 
+              g = Gm/r^2*(1-alpha_rad-Gamma)
+alpha is an ad-hoc parameter that allows the launching of the wind in case of a cool wind for example when dust is not accounted for. 
+Gamma = is the Eddington factor that depends on the dust opacity. gamma is therefore <> 0 only when nucleation is activated (``idust_opacity = 2``) 
+
+::
+
+              alpha_rad =       1.000    ! fraction of the gravitational acceleration imparted to the gas
+
+parameter entering in the above equation for the effective gravity
+
+::
+
+             iget_tdust =           0    ! method for computing dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy 3:MCFOST)
+
+defines how the dust temperature is calculated. By defaut one assumes Tdust = Tgas but option (1, under development!) shoul dbe available soon.
 
 **Have fun :)**
