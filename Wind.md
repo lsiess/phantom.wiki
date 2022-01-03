@@ -37,8 +37,7 @@ adds several option blocks in the .in file to control the wind parameters, dust 
          outer_boundary =         50.    ! delete gas particles outside this radius (au)
                   rkill =      -1.000    ! deactivate particles outside this radius (<0 is off)
 
-Here’s a brief description of each of them (remember that technical details can be found in `Siess et al. (in
-prep) <https://imgflip.com/i/389twd>`__)
+Here’s a brief description of each of them (remember that technical details can be found in `Siess et al. (in prep)
 
 ::
 
