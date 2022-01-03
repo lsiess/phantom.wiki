@@ -1,8 +1,8 @@
-Running a simulation with dusty wind mass loss
-==============================================
 
-The wind and dust formation algorithms are described in `Siess et
-al. (in prep) <https://media.giphy.com/media/XIqCQx02E1U9W/giphy.>`__.
+Running a simulation with stellar wind and dust formation
+=========================================================
+
+The wind and dust formation algorithms are described in `Siess et al. (in prep)`.
 
 Given the mass loss rate and particle's mass, spheres of particles are recurrently injected in the simulation. This means that the number of particle keeps increasing during the run.
 
@@ -100,7 +100,7 @@ set the number of shells that serve as inner boundary condition for the wind
 ::
          outer_boundary =         50.    ! delete gas particles outside this radius (au)
 
-to limit the number of particles, removes from the memory the particles that reach the distance given by outer_boundary (in astronomical unit)
+to limit the number of particles, delete from the memory the particles that reach the distance given by ``outer_boundary`` (in astronomical unit). This option is slightly different from ``rkill`` where the particles are declared as dead but are still allocated.
 
 ::
 
@@ -145,7 +145,9 @@ set the C/O ratio of the ejected wind material. For the moment only C-rich chemi
         isink_radiation =           3    ! sink radiation pressure method (0=off,1=alpha,2=dust,3=alpha+dust)
 
 set how radiation pressure is accounted for. The star's effective gravity is given by 
-              g = Gm/r^2*(1-alpha_rad-Gamma)
+
+              g = Gm/r ^2^ *(1-alpha_rad-Gamma)
+
 alpha is an ad-hoc parameter that allows the launching of the wind in case of a cool wind for example when dust is not accounted for. 
 Gamma = is the Eddington factor that depends on the dust opacity. gamma is therefore <> 0 only when nucleation is activated (``idust_opacity = 2``) 
 
@@ -157,8 +159,8 @@ parameter entering in the above equation for the effective gravity
 
 ::
 
-             iget_tdust =           0    ! calculation of the dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy (deve)
+             iget_tdust =           0    ! calculation of the dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy (devel)
 
-defines how the dust temperature is calculated. By defaut one assumes Tdust = Tgas but option (1, under development!) shoul dbe available soon.
+defines how the dust temperature is calculated. By default one assumes Tdust = Tgas but option (1, under development!) should be available soon.
 
 **Have fun :)**
