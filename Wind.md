@@ -158,7 +158,7 @@ parameter entering in the above equation for the effective gravity
 
 ::
 
-             iget_tdust =           0    ! calculation of the dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy (devel)
+             iget_tdust =           0    ! dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy (devel))
 
 defines how the dust temperature is calculated. By default one assumes Tdust = Tgas but option (1, under development!) should be available soon.
 
