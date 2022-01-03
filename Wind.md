@@ -137,7 +137,7 @@ set the C/O ratio of the ejected wind material. For the moment only C-rich chemi
    # options controling radiation pressure from sink particles
         isink_radiation =           3    ! sink radiation pressure method (0=off,1=alpha,2=dust,3=alpha+dust)
               alpha_rad =       1.000    ! fraction of the gravitational acceleration imparted to the gas
-             iget_tdust =           0    ! method for computing dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy 3:MCFOST)
+             iget_tdust =           0    ! calculation of the dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy (devel)
 
 ::
 
@@ -145,7 +145,7 @@ set the C/O ratio of the ejected wind material. For the moment only C-rich chemi
 
 set how radiation pressure is accounted for. The star's effective gravity is given by 
 
-              g = Gm/r ^2^ *(1-alpha_rad-Gamma)
+              g = Gm/r**2 *(1-alpha_rad-Gamma)
 
 alpha is an ad-hoc parameter that allows the launching of the wind in case of a cool wind for example when dust is not accounted for. 
 Gamma = is the Eddington factor that depends on the dust opacity. gamma is therefore <> 0 only when nucleation is activated (``idust_opacity = 2``) 
