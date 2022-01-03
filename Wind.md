@@ -137,7 +137,7 @@ set the C/O ratio of the ejected wind material. For the moment only C-rich chemi
    # options controling radiation pressure from sink particles
         isink_radiation =           3    ! sink radiation pressure method (0=off,1=alpha,2=dust,3=alpha+dust)
               alpha_rad =       1.000    ! fraction of the gravitational acceleration imparted to the gas
-             iget_tdust =           0    ! calculation of the dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy (devel)
+             iget_tdust =           0    ! dust temperature (0:Tdust=Tgas 1:T(r) 2:Lucy (devel)
 
 ::
 
