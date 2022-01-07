@@ -30,7 +30,7 @@ getting updates:
 branches
  git branch -a  --> list available branches
  git branch -r  --> list remote branches
- git checkout -b dustyCE origin/dustyCE  --> download branch dustyCE from origin
+ git checkout -b tripsys origin/tripsysE  --> download branch tripsys from origin
  git checkout -b mybranch --> create new branch
  git push origin mybranch --> push new branch on github
 
@@ -48,21 +48,21 @@ Merge official PHANTOM branch with local master
  git merge upstream/master
 ```
 
-Merge local master into wind branch
------------------------------------
+Merge local phantom_public into master branch
+---------------------------------------------
 ```
- git checkout master
+ git checkout phantom_public
  git pull
- git checkout wind
- git merge master
+ git checkout master
+ git merge phantom_public
 ```
 
-Ignore devel directory when merging wind with master
-----------------------------------------------------
+Ignore devel directory when merging master with phantom_public
+--------------------------------------------------------------
 ```
 Working solution : prevent the automatic commit of the merge, remove devel and commit without devel
- git checkout master
- git merge --no-commit --no-ff wind
+ git checkout phantom_public
+ git merge --no-commit --no-ff master
  git reset -- devel
  rm -Rf devel
  git commit
@@ -70,8 +70,8 @@ Working solution : prevent the automatic commit of the merge, remove devel and c
 
 The solution with .gitattribues does not work for me ?
  git config --global merge.ours.driver true
- git checkout master
+ git checkout phantom-public
  echo "devel merge=ours" >> .gitattributes
- git merge --no-commit --no-ff wind
+ git merge --no-commit --no-ff master
 ```
 
