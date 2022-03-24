@@ -75,3 +75,20 @@ The solution with .gitattribues does not work for me ?
  git merge --no-commit --no-ff master
 ```
 
+
+how to make a movie
+-------------------
+
+in splash, type /png instead of /xw at the command prompt. This generates a series of images splash_0000.png splash_0001.png etc.
+
+or use the command line
+
+`splash -r 6 -dev /png binary_00*`
+
+use the script provided to make a movie:
+
+`~/splash/scripts/movie.sh`
+
+which just executes ffmpeg as follows
+
+`ffmpeg -i splash_%04d.png -r 10 -vb 50M -bt 100M -vcodec mpeg4 -vf setpts=4.*PTS movie.mp4`
