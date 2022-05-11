@@ -30,7 +30,7 @@ getting updates:
 branches
  git branch -a  --> list available branches
  git branch -r  --> list remote branches
- git checkout -b tripsys origin/tripsysE  --> download branch tripsys from origin
+ git checkout -b tripSys origin/tripSys  --> download branch tripSys from origin
  git checkout -b mybranch --> create new branch
  git push origin mybranch --> push new branch on github
 
