@@ -76,6 +76,13 @@ The solution with .gitattribues does not work for me ?
 ```
 
 
+Interfacing MCFOST
+------------------
+```
+Pre-processor flags: -DWIND -DSINK_RADIATION -DDUST_NUCLEATION -DMCFOST -DINJECT_PARTICLES -DLIVE_ANALYSIS
+```
+
+
 how to make a movie
 -------------------
 
