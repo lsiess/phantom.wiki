@@ -33,7 +33,7 @@ branches
  git checkout -b tripSys origin/tripSys  --> download branch tripSys from origin
  git checkout -b mybranch --> create new branch
  git push origin mybranch --> push new branch on github
-
+ git branch -d mybranch --> delete mybranch
 
 set OMP THREAD number
   export OMP_NUM_THREADS=1
