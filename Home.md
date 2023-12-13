@@ -81,8 +81,12 @@ Interfacing MCFOST
 ```
 Pre-processor flags: -DWIND -DSINK_RADIATION -DDUST_NUCLEATION -DMCFOST -DINJECT_PARTICLES -DLIVE_ANALYSIS
 
+Install ds9 for visualization
+
 mcfost -get_para
 mv ref4.1.para wind.para
+
+edit parameter card
 
 ```
 
