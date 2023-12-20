@@ -44,6 +44,7 @@ Defines the number of grid points in the plnae (nx,ny), the inclinations and the
 ```
  one should use the correct extinction coefficients from the list of files in $MCFOST_INSTALL/utils/Dust/
  For amorphous carbon, one should use : **ac_opct.dat**
+
   1                          Number of species
   Mie  1 2  0.0  1.0  0.9    Grain type (Mie or DHS), N_components, mixing rule (1 = EMT or 2 = coating),  porosity, mass fraction, Vmax (for DHS)
   Draine_Si_sUV.dat  1.0     Optical indices file, volume fraction
