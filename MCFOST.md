@@ -64,6 +64,10 @@ Defines the number of grid points in the plnae (nx,ny), the inclinations and the
 overwritten, taken from dump header by Phantom
 ```
 
+To speed up calculation, one can disable SED calculation in section **Wavelength**
+
+MCFOST generates fits files. A good tool to visualize the image is with [SAO ds9](https://sites.google.com/cfa.harvard.edu/saoimageds9)
+
 Luminosity curves
 -----------------
 
