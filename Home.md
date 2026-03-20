@@ -45,7 +45,7 @@ Merge official PHANTOM branch with local master
  git checkout master
  git pull
  git fetch upstream
- git merge upstream/master
+ git merge upstream/main
 ```
 
 Merge local phantom_public into master branch
